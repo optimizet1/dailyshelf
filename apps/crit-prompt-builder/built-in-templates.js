@@ -15,7 +15,7 @@ window.BuiltInTemplateData = {
           "label": "Context",
           "heading": "CONTEXT",
           "placeholder": "Enter custom context...",
-          "default": "Perform the Task",
+          "default": "",
           "value": ""
         },
         {
